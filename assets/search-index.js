@@ -114,28 +114,58 @@ window.guideIndex = [
   "视频 06:12"
  ],
  [
-  "ZXY · SSH 终端",
+  "FinalShell · SSH 远程连接",
+  "工具下载",
+  "help.html#tool-finalshell",
+  "通过 SSH 登录 VPS，在终端管理文件和会话。 Windows · macOS · Linux 官网下载"
+ ],
+ [
+  "ZXY SSH · SSH 远程连接",
   "工具下载",
   "help.html#tool-zxy",
-  "在 Windows 上远程登录 VPS。 下载"
+  "跟随视频连接 VPS，下载页附安装和使用说明。 Windows · macOS 下载与安装"
+ ],
+ [
+  "Clash Verge Rev · VPN 客户端",
+  "工具下载",
+  "help.html#tool-clash",
+  "在 GitHub 发布页选择标为 Latest 的版本，再按系统选择安装包。 Windows · macOS · Linux 查看发布页"
+ ],
+ [
+  "v2rayN · VPN 客户端",
+  "工具下载",
+  "help.html#tool-client",
+  "本教程使用的客户端，可导入分享链接并配置系统代理。 Windows · macOS · Linux 下载正式版"
+ ],
+ [
+  "V2Box · VPN 客户端",
+  "工具下载",
+  "help.html#tool-v2box",
+  "在美区 App Store 查看 V2Box 的设备要求与下载选项。 iPhone · iPad · Mac App Store"
+ ],
+ [
+  "Gmail 邮箱 · 账号注册",
+  "账号注册",
+  "help.html#tool-gmail",
+  "在 Google 官方页面注册谷歌邮箱，按提示选择 Gmail 地址。 创建 Google 账号 注册 Gmail"
+ ],
+ [
+  "美区 Apple 账户 · 账号注册",
+  "账号注册",
+  "help.html#tool-apple",
+  "美区苹果账户使用 Apple 统一注册页，国家或地区请按实际居住地选择。 在注册页选择国家或地区 创建账户"
  ],
  [
   "CodeW · 节点管理面板",
   "工具下载",
   "help.html#tool-codew",
-  "安装面板，配置入站和直连客户。 下载"
- ],
- [
-  "v2rayN · 桌面客户端",
-  "工具下载",
-  "help.html#tool-client",
-  "导入分享链接，选择系统代理。 下载"
+  "安装面板，配置入站和直连客户。  安装文档"
  ],
  [
   "BrowserLeaks · 网络检测",
   "工具下载",
   "help.html#tool-dns",
-  "对照浏览器出口 IP 与 DNS 解析器。 下载"
+  "对照浏览器出口 IP 与 DNS 解析器。  打开检测页"
  ],
  [
   "已经有网站或面板的 VPS 能照做吗？",
