@@ -1,5 +1,119 @@
 window.guideIndex = [
  [
+  "GPT-6.3 Astra 与 Codex 实操手册",
+  "实操手册",
+  "codex.html",
+  "B仔 GPT6.3 Astra ChatGPT Codex AI 工作指令 手册 提示词"
+ ],
+ [
+  "先试试你现在的网络",
+  "实操手册",
+  "codex.html#network",
+  "网络环境 确认接入方式，检查 Windows 代理设置 Codex 00:49"
+ ],
+ [
+  "在 Windows 上安装 ChatGPT 和 Codex",
+  "实操手册",
+  "codex.html#install",
+  "安装桌面端 电脑端的下载和安装入口 Codex 01:52"
+ ],
+ [
+  "在手机上注册谷歌邮箱",
+  "实操手册",
+  "codex.html#gmail",
+  "注册谷歌邮箱 用手机申请 Gmail 地址 Codex 补充"
+ ],
+ [
+  "注册 ChatGPT，收取验证码",
+  "实操手册",
+  "codex.html#account",
+  "注册与验证 邮箱验证码、短信和 WhatsApp Codex 02:46"
+ ],
+ [
+  "如何注册美区 Apple 账户",
+  "实操手册",
+  "codex.html#apple",
+  "美区苹果账户 创建账户并核对 App Store 地区 Codex 补充"
+ ],
+ [
+  "选一个渠道开通会员",
+  "实操手册",
+  "codex.html#subscription",
+  "会员订阅 网页支付、苹果内购、恢复购买 Codex 05:16"
+ ],
+ [
+  "选中 GPT-6.3 Astra",
+  "实操手册",
+  "codex.html#astra",
+  "使用 GPT-6.3 选择模型，发出第一条消息 Codex 07:28"
+ ],
+ [
+  "5 段提示词速查",
+  "实操手册",
+  "codex.html#prompts",
+  "5 段提示词 按当前任务选提示词 Codex 08:24"
+ ],
+ [
+  "百万上下文，先查当前上限",
+  "实操手册",
+  "codex.html#context",
+  "上下文设置 核对模型支持上限和修改结果 Codex 08:49"
+ ],
+ [
+  "提示词 1 · 检查并调整上下文",
+  "复制提示词",
+  "codex.html#prompt-1",
+  "Codex 提示词1 上下文设置"
+ ],
+ [
+  "设置多智能体协作",
+  "实操手册",
+  "codex.html#agents",
+  "多智能体协作 配置任务分工，重启后验证 Codex 10:30"
+ ],
+ [
+  "提示词 2 · 检查并配置分工",
+  "复制提示词",
+  "codex.html#prompt-2",
+  "Codex 提示词2 多智能体协作"
+ ],
+ [
+  "提示词 3 · 在新任务里核对结果",
+  "复制提示词",
+  "codex.html#prompt-3",
+  "Codex 提示词3 多智能体协作"
+ ],
+ [
+  "一直显示「正在重新连接」",
+  "实操手册",
+  "codex.html#reconnect",
+  "重连排查 比对故障时间，修复后连续测三次 Codex 12:34"
+ ],
+ [
+  "提示词 4 · 定位故障并连续复测",
+  "复制提示词",
+  "codex.html#prompt-4",
+  "Codex 提示词4 重连排查"
+ ],
+ [
+  "Codex 后台怎么设",
+  "实操手册",
+  "codex.html#settings",
+  "后台设置 沙盒、联网、推理、记忆和自动审核 Codex 14:33"
+ ],
+ [
+  "12 条可以直接用的个人指令",
+  "实操手册",
+  "codex.html#instructions",
+  "12 条个人指令 把工作习惯写进项目规则 Codex 18:38"
+ ],
+ [
+  "提示词 5 · 12 条工作指令",
+  "复制提示词",
+  "codex.html#prompt-5",
+  "Codex 提示词5 12 条个人指令"
+ ],
+ [
   "如何用VPS搭建节点",
   "图文教程",
   "guide.html",

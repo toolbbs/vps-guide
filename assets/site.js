@@ -37,8 +37,8 @@
       target.scrollIntoView();
     }
     const isHelp = document.body.classList.contains('help');
-    const current = isHelp ? (id.startsWith('faq') ? 4 : 3) :
-      document.body.classList.contains('guide') ? 1 : id === 'video' ? 2 : 0;
+    if (!isHelp && !document.body.classList.contains('index')) return;
+    const current = isHelp ? (id.startsWith('faq') ? 4 : 3) : (id === 'video' ? 2 : 0);
     all('a',nav).forEach((link,i) => {
       if (i === current) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
@@ -210,7 +210,7 @@
     one('#tally').textContent = '已确认 '+ checks.filter(box => box.checked).length + ' / ' + checks.length;
   }
   checks.forEach(check => check.addEventListener('change',updateChecks));
-  updateChecks();
+  if (checks.length) updateChecks();
   const zoom = one('.zoom');
   const zoomImage = one('img',zoom);
   for(const shot of all('.shot')) {
@@ -231,7 +231,7 @@
       const message = one('.copy-message',parent);
       try {
         await navigator.clipboard.writeText(code.textContent);
-        message.textContent = '已复制到剪贴板，未执行任何命令。';
+        message.textContent = parent.closest('.prompt-block') ? '提示词已复制，可以粘贴使用。' : '已复制到剪贴板，未执行任何命令。';
       } catch {
         const r = document.createRange();
         r.selectNodeContents(code);
