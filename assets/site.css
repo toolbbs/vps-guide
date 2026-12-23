@@ -114,8 +114,7 @@ video,.poster{width:100%;height:100%}
 .chapter:hover,.chapter.active{background:var(--tint);color:var(--blue)}
 .chapter.active{font-weight:650}
 .video-hint,.video-err{font-size:14px;line-height:1.7;color:var(--muted);margin-top:12px}
-.video-hint a,.video-err a,.video-err button,.footrow p a{color:var(--blue)}
-.video-err a .ico,.footrow p a .ico{width:1em}
+.video-hint a,.video-err button{color:var(--blue)}
 .resources{padding-block:44px 36px;border-bottom:1px solid var(--rule)}
 .resource-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,5.8vw,84px);margin-top:26px}
 .resource-group h3{font-size:16px;line-height:1.5;margin-bottom:8px;color:var(--body)}
@@ -176,6 +175,25 @@ footer{border-top:1px solid var(--rule)}
 .lesson li::marker{color:var(--blue);font-weight:600}
 .lesson h3{font-size:19px;margin-top:26px}
 .lesson strong{color:var(--ink)}
+.lesson-intro{padding-top:8px;line-height:1.95;color:var(--body)}
+.lesson-intro p{margin-top:14px}
+.lesson-intro .reading-tip{font-size:14px;color:var(--muted);padding-left:14px;border-left:3px solid var(--blue)}
+.lesson-head+h3{margin-top:0}
+.lesson-jumps{display:flex;flex-wrap:wrap;column-gap:20px;row-gap:10px;padding-bottom:18px;border-bottom:1px solid var(--rule);font-size:14px;color:var(--blue)}
+.lesson-jumps a:hover{text-decoration:underline;text-underline-offset:4px}
+.subchapter{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:25px;border-top:1px solid var(--rule)}
+.subchapter .watch{font-weight:500}
+.guide-table{border:1px solid var(--rule);border-radius:12px;margin:18px auto;overflow:hidden}
+.guide-table table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:left;font-size:15px;line-height:1.8;color:var(--body)}
+.guide-table th,.guide-table td{padding:12px 16px;vertical-align:top}
+.guide-table th{color:var(--ink);font-weight:600}
+.guide-table thead th:first-child{width:28%}
+.guide-table thead{background:var(--sub)}
+.guide-table tbody tr{border-top:1px solid var(--rule)}
+.guide-table a{color:var(--blue);text-decoration:underline;text-decoration-color:#5275b164;text-underline-offset:.2em}
+.guide-table .ico{width:1.1em;height:1.1em;vertical-align:-2px}
+.guide-qa h4{font-size:17px;line-height:1.6;margin:23px 0 0}
+.guide-qa h4+p{margin-top:7px}
 .checks{padding:20px 22px;border:1px solid var(--rule);border-radius:13px;background:var(--sub);margin:22px auto}
 #tally{font-size:14px;color:var(--blue)}
 .checks label{display:flex;gap:10px;color:var(--body);margin-top:13px;cursor:pointer;align-items:start;font-size:15px;line-height:1.8}
@@ -190,12 +208,15 @@ footer{border-top:1px solid var(--rule)}
 .lesson .done{background:none;padding:2px 0;color:var(--body);margin-top:21px}
 .done svg,.done b{color:#128262}
 [data-theme=dark] .done svg,[data-theme=dark] .done b{color:#61d5b0}
-figure{margin:22px 0}
+figure{margin:22px auto 28px}
 .shot{width:100%;display:block;overflow:hidden;border-radius:11px;position:relative;cursor:zoom-in;border:1px solid var(--rule)}
 .shot img{width:100%;height:auto}
 .shot span{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:8px;display:grid;place-items:center;background:#10203bd4;color:white}
 .shot:hover span{background:#1762eb}
-figcaption{font-size:13px;text-align:center;color:var(--muted);margin-top:8px}
+figcaption{font-size:14px;line-height:1.7;color:var(--muted);margin-top:10px}
+figcaption b,figcaption time{display:inline-block;white-space:nowrap;margin-right:10px;font-variant-numeric:tabular-nums}
+figcaption b{color:var(--blue);font-weight:600}
+figcaption time{border-left:1px solid var(--rule);padding-left:10px}
 .cmd{background:#0f2038;color:#fff;border-radius:10px;margin:19px 0;overflow:hidden}
 .cmd>div{border-bottom:1px solid #ffffff20;font-size:14px;color:#d9e6fd;padding:9px 16px}
 .cmd>div span,.copy{gap:7px}
@@ -318,7 +339,8 @@ html:has(dialog[open]){overflow:hidden}
  .mobile-toc select{padding:6px 9px;background:var(--sub);color:var(--ink);border:1px solid var(--rule);border-radius:7px}
  .article header{padding-bottom:21px}
  .article header p,.lede{font-size:16px}
- .lesson{scroll-margin-top:49px;padding-block:26px}
+ .lesson,.lesson [id]{scroll-margin-top:52px}
+ .lesson{padding-block:26px}
  .lesson-head{gap:9px}
  .lesson h2{gap:8px}
  .watch{padding:4px 7px;font-size:13px;gap:4px}
@@ -333,6 +355,13 @@ html:has(dialog[open]){overflow:hidden}
  .full-image img{align-self:start}
 }
 @media(max-width:520px){
+ .lesson-intro,.guide-qa h4{font-size:15px}
+ .guide-table th,.guide-table td{padding:10px}
+ .guide-table thead th:first-child{width:36%}
+ .guide-table table,.lesson-intro .reading-tip,figcaption{font-size:13px}
+ .lesson h3{font-size:17px;line-height:1.55}
+ .lesson-jumps{column-gap:16px}
+ figure{margin:18px auto 22px}
  .resources .section-head{gap:8px}
  .resources .section-head h2{font-size:clamp(19px,5.4vw,23px)}
  .herogrid{padding:32px 0 12px}

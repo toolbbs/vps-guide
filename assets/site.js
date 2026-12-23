@@ -131,7 +131,7 @@
       selected = t;
       highlight(t);
       hint.hidden = false;
-      hint.textContent = '正在加载原站视频，缓冲期间可以先阅读图文版。';
+      hint.textContent = '正在加载视频，缓冲期间可以先阅读图文版。';
       errorBox.hidden = true;
       cover.hidden = true;
       demo.hidden = false;
@@ -156,7 +156,7 @@
       hint.textContent = '正在缓冲，跨章节跳转可能需要一些时间。';
     });
     demo.addEventListener('playing', () => {
-      hint.textContent = '视频来自 ToolBBS 原帖 · 点击章节可切换播放位置';
+      hint.textContent = '点击章节可跳转到对应的操作步骤。';
     });
     demo.addEventListener('timeupdate', () => highlight(demo.currentTime));
     all('[data-play]').forEach(link => link.addEventListener('click', () => start(Number(link.dataset.play))));

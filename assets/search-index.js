@@ -114,13 +114,73 @@ window.guideIndex = [
   "视频 06:12"
  ],
  [
-  "FinalShell · SSH 远程连接",
+  "创建直连客户并关联入站",
+  "图文教程",
+  "guide.html#create-client",
+  "客户名 到期 winds 流量"
+ ],
+ [
+  "在分享窗口复制节点链接",
+  "图文教程",
+  "guide.html#clipboard",
+  "复制V2rayN 分享二维码"
+ ],
+ [
+  "系统代理和全局路由",
+  "图文教程",
+  "guide.html#sys-proxy",
+  "自动配置 V4 全局 Global"
+ ],
+ [
+  "路由与自定义 DNS",
+  "图文教程",
+  "guide.html#routing",
+  "设置 IPIfNonMatch prefer_ipv4"
+ ],
+ [
+  "浏览器出口 IP 与 DNS 服务器",
+  "图文教程",
+  "guide.html#exit-ip",
+  "检测 BrowserLeaks"
+ ],
+ [
+  "Windows 与浏览器位置权限",
+  "图文教程",
+  "guide.html#location",
+  "隐私 位置 Chrome"
+ ],
+ [
+  "收发消息验证连接",
+  "图文教程",
+  "guide.html#messages",
+  "Codex Gemini 对话"
+ ],
+ [
+  "常见故障对照表",
+  "图文教程",
+  "guide.html#troubleshoot",
+  "排错 报错 解决方案"
+ ],
+ [
+  "手机与多设备使用",
+  "图文教程",
+  "guide.html#questions",
+  "设备数量 共享IP 独享IP"
+ ],
+ [
+  "专线云 · 网络服务器购买",
+  "工具下载",
+  "help.html#tool-server",
+  "查看 VPS 套餐，购买前先确认机房、带宽、流量和公网 IP 类型。 网络服务器购买 前往购买"
+ ],
+ [
+  "FinalShell · 服务器与 SSH 远程连接",
   "工具下载",
   "help.html#tool-finalshell",
   "通过 SSH 登录 VPS，在终端管理文件和会话。 Windows · macOS · Linux 官网下载"
  ],
  [
-  "ZXY SSH · SSH 远程连接",
+  "ZXY SSH · 服务器与 SSH 远程连接",
   "工具下载",
   "help.html#tool-zxy",
   "跟随视频连接 VPS，下载页附安装和使用说明。 Windows · macOS 下载与安装"
@@ -231,6 +291,6 @@ window.guideIndex = [
   "关于本指南与资料来源",
   "帮助",
   "help.html#sources",
-  "原帖 说明 参考 ToolBBS"
+  "说明 参考 视频 作者 B 仔"
  ]
 ];
