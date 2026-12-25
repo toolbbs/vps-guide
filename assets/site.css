@@ -251,6 +251,55 @@ summary svg{color:var(--blue)}
 .codex .article h1{font-size:clamp(29px,2.75vw,39px);text-wrap:balance}
 .codex .article .manual-author{display:flex;align-items:center;gap:8px;color:var(--blue);font-weight:600;font-size:14px;margin:0 0 12px}
 .manual-intro{margin:22px auto 0;color:var(--body)}
+/* 手册内的分步插图与注册视频 */
+.codex .step-pictures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:15px 0 26px}
+.codex .step-pictures figure{width:100%;margin:0}
+.codex .step-pictures figure:nth-child(odd):last-child{grid-column:1/-1}
+.codex .step-pictures .shot{background:white;width:fit-content;max-width:100%;margin:auto}
+.codex .step-pictures .shot img{max-height:460px;width:auto;max-width:100%;margin:auto}
+.codex .step-pictures figcaption{line-height:1.6}
+.clip-links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.clip-links a{display:flex;align-items:center;gap:9px;padding:13px 14px;border-radius:10px;color:var(--blue);background:var(--sky);border:1px solid var(--rule);font-size:15px}
+.clip-links a:hover{border-color:currentColor}
+.clip-links a .ico{width:18px}
+.clip-links a span{font-size:13px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+.manual-video{container-type:inline-size;scroll-margin-top:14px}
+.clip-stage{position:relative;aspect-ratio:16/9;background:#091425;isolation:isolate;overflow:hidden;border-radius:14px}
+.clip-stage video{object-fit:contain}
+.clip-play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:0 6.5%;color:white;text-align:left;overflow:hidden;background:radial-gradient(ellipse at 85% 75%,#2867cd,transparent 62%),linear-gradient(112deg,#081d47,#104aab)}
+#apple-video .clip-play{background:radial-gradient(ellipse at 95% 84%,#53699c,transparent 65%),linear-gradient(115deg,#0b1628,#1e365a)}
+.clip-overline,.clip-action{display:flex;gap:1.5cqw;align-items:center}
+.clip-overline{color:#d9e9ff;font-size:clamp(11px,2.3cqw,18px);letter-spacing:.06em}
+.clip-play strong{color:inherit;font-size:5.25cqw;letter-spacing:-.025em;line-height:1.35;margin:3cqw 0 1.3cqw}
+.clip-sub{font-size:clamp(10px,2.5cqw,20px);color:#ebf3ff}
+.clip-action{margin-top:6.2cqw;font-size:clamp(12px,2.65cqw,21px);font-weight:600}
+.clip-action span{width:8cqw;height:8cqw;min-width:29px;min-height:29px;border-radius:50%;display:grid;place-items:center;background:white;color:#155dda}
+.clip-action svg{width:42%;height:42%;margin-left:4%}
+.clip-play:hover .clip-action span{box-shadow:0 0 0 1cqw #ffffff2b}
+.clip-play:focus-visible{outline-offset:-5px;outline:3px solid #fff}
+.clip-duration{font-size:clamp(11px,2cqw,16px);position:absolute;bottom:3cqw;right:3.5cqw;padding:1px 7px;border-radius:5px;background:#051429b8;font-variant-numeric:tabular-nums}
+.clip-art{position:absolute;right:10%;top:48%;transform:translateY(-50%);width:21%;aspect-ratio:1;color:#e24033}
+#apple-video .clip-art{color:#101b2e}
+.clip-art:before,.clip-art:after{content:"";position:absolute;inset:-38%;border:.15cqw solid #ffffff2e;border-radius:50%}
+.clip-art:after{inset:-70%;opacity:.42}
+.clip-art span,.clip-art i{display:grid;place-items:center;position:absolute;box-shadow:0 2cqw 5cqw #07163347}
+.clip-art span{inset:0;background:linear-gradient(140deg,#fff,#e2ecfb);border-radius:26%;transform:rotate(-8deg)}
+.clip-art i{bottom:-6%;right:-9%;width:35%;aspect-ratio:1;background:#118764;color:white;border:.55cqw solid white;border-radius:50%}
+.clip-art .ico{width:60%;height:60%}
+.clip-art i .ico{width:76%;height:76%;stroke-width:3}
+.manual-video figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:5px 12px}
+.manual-video figcaption a,.clip-retry{color:var(--blue);white-space:nowrap}
+.manual-video figcaption a:hover,.clip-retry:hover{text-decoration:underline}
+.clip-error{margin-top:7px;color:var(--warn-text);font-size:14px}
+.clip-retry{font-weight:600;padding:6px}
+@media(max-width:700px){
+ .clip-links,.codex .step-pictures{grid-template-columns:1fr;gap:10px}
+ .codex .step-pictures{margin-left:-1.8em}
+ .codex .step-pictures figure+figure{margin-top:8px}
+ .clip-links a{padding:10px 12px;font-size:14px}
+ .manual-video figcaption{font-size:12px}
+ .clip-stage{border-radius:10px}
+}
 .manual-contents{border:1px solid var(--rule);background:var(--sub);border-radius:12px;overflow:hidden}
 .manual-contents summary{color:var(--ink);padding:14px 18px;gap:14px}
 .manual-contents summary small{font-size:13px;color:var(--muted);margin-left:auto;font-weight:500}

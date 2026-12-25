@@ -170,6 +170,58 @@
     }
   }
 
+  const clips = all('.manual-video');
+  for (const clip of clips) {
+    const player = one('video', clip);
+    const cover = one('.clip-play', clip);
+    const error = one('.clip-error', clip);
+    const status = one('.clip-status', clip);
+    const retry = one('.clip-retry', clip);
+    cover.hidden = false;
+    function failed() {
+      status.textContent = '也可在新窗口尝试播放。';
+      error.hidden = false;
+    }
+    function play() {
+      cover.hidden = true;
+      error.hidden = true;
+      status.textContent = '正在加载视频…';
+      if (player.error) player.load();
+      player.focus({preventScroll:true});
+      player.play().catch(reason => {
+        if (reason.name === 'AbortError') return;
+        if (reason.name === 'NotAllowedError') {
+          status.textContent = '请点击播放器内的播放键。';
+          return;
+        }
+        failed();
+      });
+    }
+    cover.addEventListener('click', play);
+    retry.addEventListener('click', play);
+    player.addEventListener('play', () => {
+      cover.hidden = true;
+      for (const other of clips) {
+        if (other !== clip) one('video',other).pause();
+      }
+    });
+    player.addEventListener('waiting', () => {
+      status.textContent = '正在缓冲…';
+    });
+    player.addEventListener('playing', () => {
+      error.hidden = true;
+      status.textContent = '正在播放，可拖动进度条。';
+    });
+    player.addEventListener('pause', () => {
+      if (!player.error && !player.ended) status.textContent = '已暂停，点击继续播放。';
+    });
+    player.addEventListener('ended', () => {
+      status.textContent = '播放完毕，可以重播。';
+      cover.hidden = false;
+    });
+    player.addEventListener('error', failed);
+  }
+
   const toc = one('.side nav');
   if (!toc) return;
   const jump = one('#jump');

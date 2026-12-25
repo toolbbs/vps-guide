@@ -6,10 +6,10 @@ window.guideIndex = [
   "B仔 GPT6.3 Astra ChatGPT Codex AI 工作指令 手册 提示词"
  ],
  [
-  "先试试你现在的网络",
+  "跨境网络环境配置",
   "实操手册",
   "codex.html#network",
-  "网络环境 确认接入方式，检查 Windows 代理设置 Codex 00:49"
+  "网络环境 选择网络服务，自己搭建或提交工单 Codex 00:49"
  ],
  [
   "在 Windows 上安装 ChatGPT 和 Codex",
@@ -18,22 +18,34 @@ window.guideIndex = [
   "安装桌面端 电脑端的下载和安装入口 Codex 01:52"
  ],
  [
-  "在手机上注册谷歌邮箱",
+  "注册谷歌邮箱",
   "实操手册",
   "codex.html#gmail",
-  "注册谷歌邮箱 用手机申请 Gmail 地址 Codex 补充"
+  "注册谷歌邮箱 申请 Gmail 地址，跟着视频验证邮箱 Codex 补充"
+ ],
+ [
+  "Gmail 邮箱注册视频教程",
+  "视频教程",
+  "codex.html#gmail-video",
+  "注册谷歌邮箱 从添加账号到验证手机号 02:58"
+ ],
+ [
+  "注册美区 Apple 账户",
+  "实操手册",
+  "codex.html#apple",
+  "美区苹果账户 创建账户，核对 App Store 地区与付款方式 Codex 补充"
+ ],
+ [
+  "美区 Apple 账户注册视频教程",
+  "视频教程",
+  "codex.html#apple-video",
+  "美区苹果账户 创建 Apple 账户，核对商店地区 08:55"
  ],
  [
   "注册 ChatGPT，收取验证码",
   "实操手册",
   "codex.html#account",
   "注册与验证 邮箱验证码、短信和 WhatsApp Codex 02:46"
- ],
- [
-  "如何注册美区 Apple 账户",
-  "实操手册",
-  "codex.html#apple",
-  "美区苹果账户 创建账户并核对 App Store 地区 Codex 补充"
  ],
  [
   "选一个渠道开通会员",
